@@ -1,4 +1,4 @@
-# EXP-7-Simulation-of-Frequency-Response-of-Common-Emitter-CE-Configuration
+<img width="1783" height="2048" alt="image" src="https://github.com/user-attachments/assets/e93cd7d6-23c5-4ef4-9cef-0a40a3238529" /># EXP-7-Simulation-of-Frequency-Response-of-Common-Emitter-CE-Configuration
 Aim
 To design and simulate the frequency response of a Common Emitter (CE) configuration circuit using LTspice.
 Software Required
@@ -11,7 +11,6 @@ Procedure
 5.	Save the file by giving an appropriate file name. 
 6.	Click on the Run option → Advanced → select AC Analysis → enter the required amplitude, time delay and step-time values. 
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
-Circuit Diagram
 
 
 
@@ -19,6 +18,8 @@ Circuit Diagram
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+![Uploading image.png…]()
+
 
 
 
